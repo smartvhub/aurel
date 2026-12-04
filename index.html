@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171715" />
+  <meta name="description" content="AUREL — Architecture, spaces and objects shaped by intention." />
+  <title>AUREL — Architecture in its own element</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="AUREL home">AUREL<span>®</span></a>
+    <div class="topbar-meta"><span>INDEPENDENT CREATIVE PRACTICE</span><span class="availability"><i></i> AVAILABLE FOR SELECT PROJECTS</span></div>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span>MENU</span><b><i></i><i></i></b>
+    </button>
+  </header>
+
+  <nav class="menu-overlay" aria-hidden="true">
+    <div class="menu-top"><span>AUREL® / INDEX</span><button class="menu-close" aria-label="Close navigation">CLOSE <b>×</b></button></div>
+    <div class="menu-links">
+      <a href="#home"><small>01</small> HOME <em>↗</em></a>
+      <a href="#work"><small>02</small> SELECTED WORK <em>↗</em></a>
+      <a href="#studio"><small>03</small> STUDIO <em>↗</em></a>
+      <a href="#contact"><small>04</small> CONTACT <em>↗</em></a>
+    </div>
+    <div class="menu-bottom"><span>SPACES WITH A POINT OF VIEW.</span><span>© AUREL 2026</span></div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" role="img" aria-label="Minimal sculptural concrete architecture">
+        <div class="hero-image-shade"></div>
+        <div class="hero-caption"><span>FIG. 001 — FORM STUDY</span><span>36° 07' N / 115° 10' W</span></div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span>ARCHITECTURE</span><span>OBJECTS</span><span>EXPERIENCES</span></p>
+        <h1>FORM<br><span>FOLLOWS</span><br><i>FEELING.</i></h1>
+        <div class="hero-bottom">
+          <p>A considered approach to space, material<br>and the moments in between.</p>
+          <a class="round-link" href="#work" aria-label="Explore selected work"><span>EXPLORE<br>OUR WORK</span><b>↓</b></a>
+        </div>
+      </div>
+      <div class="hero-index"><span>01 / 04</span><span>SCROLL TO EXPLORE</span></div>
+    </section>
+
+    <section class="intro section-pad" id="studio">
+      <div class="section-kicker"><span>01 — THE STUDIO</span><span>EST. MMXXVI</span></div>
+      <div class="intro-grid">
+        <h2>WE MAKE<br>SPACE FOR<br><i>WHAT MATTERS.</i></h2>
+        <div class="intro-aside">
+          <div class="intro-mark">A<span>/</span></div>
+          <p>AUREL is an independent creative practice exploring the relationship between architecture, objects and atmosphere. We create with restraint, curiosity and a deep respect for material.</p>
+          <a class="text-link" href="#contact">GET TO KNOW US <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section-pad" id="work">
+      <div class="section-kicker"><span>02 — SELECTED WORK</span><span>2024 — 2026</span></div>
+      <div class="work-heading"><h2>SPACES<br>THAT <i>STAY.</i></h2><p>A selection of explorations<br>in form, light and living.</p></div>
+      <div class="project-stage">
+        <div class="project-image project-image-1" data-project-image></div>
+        <div class="project-image project-image-2" data-project-image></div>
+        <div class="project-image project-image-3" data-project-image></div>
+        <div class="project-info">
+          <div><span class="project-number">01 / 03</span><h3 data-project-title>THE QUIET HOUSE</h3><p data-project-type>RESIDENTIAL · 2026</p></div>
+          <p class="project-description" data-project-description>A study in stillness, natural light and the quiet power of material.</p>
+        </div>
+        <div class="project-controls">
+          <div class="project-progress"><span class="progress-fill"></span></div>
+          <div class="project-arrows"><button class="project-prev" aria-label="Previous project">←</button><button class="project-next" aria-label="Next project">→</button></div>
+          <span class="swipe-note">DRAG / SWIPE TO EXPLORE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="object-section">
+      <div class="object-copy">
+        <div class="section-kicker"><span>03 — FORM IN MOTION</span><span>AN EXERCISE IN VOLUME</span></div>
+        <h2>BEYOND<br>THE <i>PLANE.</i></h2>
+        <p>We are drawn to the tension between precision and the unexpected. A study of mass, balance and negative space — made to be experienced, not explained.</p>
+        <span class="object-note">INTERACTIVE OBJECT / 001</span>
+      </div>
+      <div class="object-canvas" id="object-canvas">
+        <div class="canvas-label">AUREL FORM STUDY <span>DRAG TO ROTATE</span></div>
+        <div class="canvas-fallback" aria-hidden="true"><div class="fallback-shape"></div></div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="section-kicker"><span>04 — START A CONVERSATION</span><span>NEW PROJECTS / 2027</span></div>
+      <h2>HAVE A<br>GOOD <i>FEELING?</i></h2>
+      <div class="contact-bottom"><p>For collaborations, commissions<br>and considered conversations.</p><a href="mailto:hello@aurel.studio" class="contact-link">LET'S TALK <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="wordmark" href="#home">AUREL<span>®</span></a><span>MADE WITH INTENTION.</span><span>© 2026 AUREL</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
